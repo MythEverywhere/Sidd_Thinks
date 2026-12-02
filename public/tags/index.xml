@@ -22,5 +22,26 @@
       <guid>http://localhost:1313/Sidd_Thinks/tags/philosophy/</guid>
       <description></description>
     </item>
+    <item>
+      <title>Climate Change</title>
+      <link>http://localhost:1313/Sidd_Thinks/tags/climate-change/</link>
+      <pubDate>Sun, 05 Apr 2020 21:20:00 +0530</pubDate>
+      <guid>http://localhost:1313/Sidd_Thinks/tags/climate-change/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Economy</title>
+      <link>http://localhost:1313/Sidd_Thinks/tags/economy/</link>
+      <pubDate>Sun, 05 Apr 2020 21:20:00 +0530</pubDate>
+      <guid>http://localhost:1313/Sidd_Thinks/tags/economy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Humanity</title>
+      <link>http://localhost:1313/Sidd_Thinks/tags/humanity/</link>
+      <pubDate>Sun, 05 Apr 2020 21:20:00 +0530</pubDate>
+      <guid>http://localhost:1313/Sidd_Thinks/tags/humanity/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

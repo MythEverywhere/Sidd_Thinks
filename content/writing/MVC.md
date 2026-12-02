@@ -3,7 +3,7 @@ title: "Minimal Viable Celebratron"
 date: 2026-12-01T21:20:00+05:30
 draft: false
 tags: ["culture", "philosophy"]
-summary: "A short one-line description that appears on the Writing list page."
+summary: "A essay on how we have lost the meaning of celebration by reducing the celebrations to small purchases."
 ---
 When *Bhagvan* **Ram** came back to *Ayodhya* after defeating *Ravan* in *Lanka*, people celebrated his return with lighting of earthen lamps or popularly called *deepak* or *diya*.  These *diyas* were symbol of hard work and dedication which people had put into welcoming **Ram**. Before modern times, this celebration held so much value because how much effort people invested in celebrating. 
 
@@ -17,14 +17,3 @@ To celebrate a festival, with the level of efforts which the people of *Ayodhya*
 >let’s not speak in any language;  
 >let’s stop for a second,  
 >and not move our arms so much.*"
-
-
-This is the opening paragraph of your essay. Write naturally—just plain text.
-
-## A Section Heading
-
-Use **bold** for emphasis, *italics* for tone, or blockquotes for lines you want to stand out:
-
-> "A quote or a line of poetry sits cleanly like this."
-
-You can add as many paragraphs or sections as you like.

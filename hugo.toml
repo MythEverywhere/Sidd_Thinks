@@ -4,6 +4,7 @@ title = 'Sidd_Thinks'
 theme = 'PaperMod'
 
 [params]
+  mainSections = ["projects", "writing"]  
   ShowReadingTime = true
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true

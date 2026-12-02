@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Climate Change on Sidd_Thinks</title>
+    <link>http://localhost:1313/Sidd_Thinks/tags/climate-change/</link>
+    <description>Recent content in Climate Change on Sidd_Thinks</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 05 Apr 2020 21:20:00 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/Sidd_Thinks/tags/climate-change/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bigger Picture: Nauru - Climate Change - Epidemics</title>
+      <link>http://localhost:1313/Sidd_Thinks/writing/nauru/</link>
+      <pubDate>Sun, 05 Apr 2020 21:20:00 +0530</pubDate>
+      <guid>http://localhost:1313/Sidd_Thinks/writing/nauru/</guid>
+      <description>Essay linking our extraction economy to climate change and pandemics.</description>
+    </item>
+  </channel>
+</rss>
