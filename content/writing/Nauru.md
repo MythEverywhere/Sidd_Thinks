@@ -3,7 +3,7 @@ title: "Bigger Picture: Nauru - Climate Change - Epidemics"
 date: 2020-04-05T21:20:00+05:30
 draft: false
 tags: ["climate change", "economy", "humanity"]
-summary: "Essay linking our extraction economy to climate change and pandemics."
+summary: "Essay, linking our extraction economy to climate change and pandemics."
 ---
 ### The story of Nauru 
 
@@ -44,14 +44,25 @@ Actions like using less energy and  switching to renewables, eating more meat fr
 
 
 
-Sources : 
+Sources: 
+
 1.This Changes Everything - Naomi Klein
+
 2.Yale -https://e360.yale.edu/
-3.The Guardian -  https://www.theguardian.com/environment/2017/jul/10/earths-sixth-mass-extinction-event-already-underway-scientists-warn
+
+3.The Guardian -  https://www.theguardian.com/environment/2017/jul/10/
+earths-sixth-mass-extinction-event-already-underway-scientists-warn
+
 4.NPR-https://www.npr.org/sections/goatsandsoda/2016/08/03/488400947/anthrax-outbreak-in-russia-thought-to-be-result-of-thawing-permafrost
+
 5.Vox - https://www.youtube.com/watch?v=tSA5HNFBwnk
+
 6.NewsWeek - https://www.newsweek.com/melting-glaciers-thawing-permafrost-ancient-viruses-1486037
+
 7. Nature - https://www.nature.com/articles/nature06536
+
 8. National Library of Medicine - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2176051/
+
 9. https://davidsuzuki.org/what-you-can-do/top-10-ways-can-stop-climate-change/
+
 10. National Geographic - https://www.nationalgeographic.com/magazine/2020/04/your-actions-alone-cant-save-the-planet-but-these-habits-can-help/
