@@ -1,0 +1,41 @@
+<script>
+  (function () {
+    const html = document.documentElement;
+    const sunBtn = document.getElementById("theme-toggle");
+
+    // Restore sepia if the user previously turned it on
+    if (localStorage.getItem("pref-sepia") === "true") {
+      html.classList.add("sepia");
+    }
+
+    if (sunBtn) {
+      // Create the new Sepia (book) icon button right next to sun/moon
+      const sepiaBtn = document.createElement("button");
+      sepiaBtn.id = "sepia-toggle";
+      sepiaBtn.type = "button";
+      sepiaBtn.title = "Toggle Sepia Mode";
+      sepiaBtn.setAttribute("aria-label", "Toggle Sepia Mode");
+      sepiaBtn.innerHTML = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+        </svg>
+      `;
+
+      sunBtn.insertAdjacentElement("afterend", sepiaBtn);
+
+      // Click book icon -> toggle Sepia on/off
+      sepiaBtn.addEventListener("click", () => {
+        const isSepia = html.classList.toggle("sepia");
+        localStorage.setItem("pref-sepia", isSepia);
+      });
+
+      // Click sun/moon icon -> turn off Sepia so Light/Dark works normally
+      sunBtn.addEventListener("click", () => {
+        html.classList.remove("sepia");
+        localStorage.setItem("pref-sepia", "false");
+      });
+    }
+  })();
+</script>

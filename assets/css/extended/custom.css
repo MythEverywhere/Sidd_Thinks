@@ -2,3 +2,37 @@
     min-height: auto;
     margin: 20px 0 30px 0;
 }
+
+/* Sepia Theme */
+html.sepia,
+html.sepia[data-theme="dark"],
+html.sepia[data-theme="light"],
+html.sepia body,
+html.sepia body.dark {
+    --theme: #f4ecd8 !important;
+    --entry: #efe4c8 !important;
+    --primary: #3b2f2f !important;
+    --secondary: #5c4b4b !important;
+    --tertiary: #e2d5b5 !important;
+    --content: #3b2f2f !important;
+    --code-bg: #e8dcc0 !important;
+    --border: #d8c8a8 !important;
+    background: #f4ecd8 !important;
+    color: #3b2f2f !important;
+}
+
+#sepia-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin-left: 10px;
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+}
+
+html.sepia #sepia-toggle {
+    color: #8b5a2b;
+}

@@ -20,9 +20,6 @@
     <loc>http://localhost:1313/Sidd_Thinks/writing/</loc>
     <lastmod>2026-12-01T21:20:00+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/Sidd_Thinks/about/</loc>
-    <lastmod>2026-12-01T21:08:10+05:30</lastmod>
-  </url><url>
     <loc>http://localhost:1313/Sidd_Thinks/writing/nauru/</loc>
     <lastmod>2020-04-05T21:20:00+05:30</lastmod>
   </url><url>
@@ -34,6 +31,8 @@
   </url><url>
     <loc>http://localhost:1313/Sidd_Thinks/tags/humanity/</loc>
     <lastmod>2020-04-05T21:20:00+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/Sidd_Thinks/about/</loc>
   </url><url>
     <loc>http://localhost:1313/Sidd_Thinks/categories/</loc>
   </url><url>
