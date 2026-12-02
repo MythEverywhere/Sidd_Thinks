@@ -1,0 +1,29 @@
+baseURL = 'https://mytheverywhere.github.io/Sidd_Thinks/'
+languageCode = 'en-us'
+title = 'Sidd_Thinks'
+theme = 'PaperMod'
+
+[params]
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  defaultTheme = "auto"
+
+  [params.homeInfoParams]
+    Title = "Hi, I'm Siddharth"
+    Content = "Analytics & data engineering projects, alongside essays on culture and philosophy."
+
+[menus]
+  [[menus.main]]
+    name = "Projects"
+    pageRef = "/projects"
+    weight = 10
+  [[menus.main]]
+    name = "Writing"
+    pageRef = "/writing"
+    weight = 20
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 30

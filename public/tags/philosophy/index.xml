@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Philosophy on Sidd_Thinks</title>
+    <link>http://localhost:1313/Sidd_Thinks/tags/philosophy/</link>
+    <description>Recent content in Philosophy on Sidd_Thinks</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 01 Dec 2026 21:20:00 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/Sidd_Thinks/tags/philosophy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Minimal Viable Celebratron</title>
+      <link>http://localhost:1313/Sidd_Thinks/writing/first-essay/</link>
+      <pubDate>Tue, 01 Dec 2026 21:20:00 +0530</pubDate>
+      <guid>http://localhost:1313/Sidd_Thinks/writing/first-essay/</guid>
+      <description>A short one-line description that appears on the Writing list page.</description>
+    </item>
+  </channel>
+</rss>
